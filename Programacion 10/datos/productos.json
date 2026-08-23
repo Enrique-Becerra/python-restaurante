@@ -1,0 +1,14 @@
+[
+    {
+        "codigo": "0101",
+        "nombre": "Pollo Asado",
+        "categoria": "Comida",
+        "precio": 5.5
+    },
+    {
+        "codigo": "01",
+        "nombre": "Pan",
+        "categoria": "Comida",
+        "precio": 1.0
+    }
+]
